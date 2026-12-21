@@ -1,0 +1,171 @@
+┏━(Message from Kali developers)
+┃
+┃ This is a minimal installation of Kali Linux, you likely
+┃ want to install supplementary tools. Learn how:
+┃ ⇒ https://www.kali.org/docs/troubleshooting/common-minimum-setup/
+┃
+┗━(Run: “touch ~/.hushlogin” to hide this message)
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ mkdir test_dir
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -ld test_dir/
+drwxrwxrwx 1 beatboxandchill beatboxandchill 512 Dec 22 01:33 test_dir/
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ cd test_dir/
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ touch example.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ mv example.txt renamed_example.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ ls
+renamed_example.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:997:997:systemd Network Management:/:/usr/sbin/nologin
+_dhcpcd:x:995:995:DHCP Client Daemon:/var/lib/dhcpcd:/sbin/nologin
+messagebus:x:989:989:System Message Bus:/nonexistent:/usr/sbin/nologin
+tcpdump:x:988:988:tcpdump:/nonexistent:/usr/sbin/nologin
+_rpc:x:100:65534::/run/rpcbind:/usr/sbin/nologin
+statd:x:101:65534::/var/lib/nfs:/usr/sbin/nologin
+sshd:x:986:65534:sshd user:/run/sshd:/usr/sbin/nologin
+beatboxandchill:x:1000:1000::/home/beatboxandchill:/bin/bash
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ head -n 5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ tail -n 5 /etc/passwd
+tcpdump:x:988:988:tcpdump:/nonexistent:/usr/sbin/nologin
+_rpc:x:100:65534::/run/rpcbind:/usr/sbin/nologin
+statd:x:101:65534::/var/lib/nfs:/usr/sbin/nologin
+sshd:x:986:65534:sshd user:/run/sshd:/usr/sbin/nologin
+beatboxandchill:x:1000:1000::/home/beatboxandchill:/bin/bash
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ grep "root" /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare/test_dir]
+└─$ cd ..
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ zip -r test_dir.zip test_dir/
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+ extracting: unzipped_dir/test_dir/renamed_example.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ wget https://example.com/sample.txt
+--2026-12-22 01:38:48--  https://example.com/sample.txt
+Resolving example.com (example.com)... 104.20.23.154, 172.66.147.243, 2606:4700:90d5:72db:f242:662:ef6b:ff98
+Connecting to example.com (example.com)|104.20.23.154|:443... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-12-22 01:38:49 ERROR 404: Not Found.
+
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ wget https://sample-files.com/downloads/documents/txt/simple.txt -O sample.txt
+--2026-12-22 01:41:29--  https://sample-files.com/downloads/documents/txt/simple.txt
+Resolving sample-files.com (sample-files.com)... 15.235.219.232
+Connecting to sample-files.com (sample-files.com)|15.235.219.232|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 225 [text/plain]
+Saving to: ‘sample.txt’
+
+sample.txt                    100%[=================================================>]     225  --.-KB/s    in 0.001s
+
+2026-12-22 01:41:30 (237 KB/s) - ‘sample.txt’ saved [225/225]
+
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ touch secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -ls secure.txt
+0 -rwxrwxrwx 1 beatboxandchill beatboxandchill 0 Dec 22 01:42 secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ chmod 444 secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -ls secure.txt
+0 -r-xr-xr-x 1 beatboxandchill beatboxandchill 0 Dec 22 01:42 secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -la secure.txt
+-r-xr-xr-x 1 beatboxandchill beatboxandchill 0 Dec 22 01:42 secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ stat secure.txt
+  File: secure.txt
+  Size: 0               Blocks: 0          IO Block: 512    regular empty file
+Device: 0,72    Inode: 1125899907005307  Links: 1
+Access: (0555/-r-xr-xr-x)  Uid: ( 1000/beatboxandchill)   Gid: ( 1000/beatboxandchill)
+Access: 2026-12-22 01:42:01.391025600 +0530
+Modify: 2026-12-22 01:42:01.391025600 +0530
+Change: 2026-12-22 01:42:54.725924300 +0530
+ Birth: -
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ mount | grep ' /mnt/k '
+K:\ on /mnt/k type 9p (rw,noatime,aname=drvfs;path=K:\;uid=1000;gid=1000;symlinkroot=/mnt/,cache=5,access=client,msize=65536,trans=fd,rfd=6,wfd=6)
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ cp secure.txt ~/secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls
+sample.txt  secure.txt  test_dir  test_dir.zip  unzipped_dir
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ chmod 444 ~/secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -l secure.txt
+-r-xr-xr-x 1 beatboxandchill beatboxandchill 0 Dec 22 01:42 secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ ls -l ~/secure.txt
+-r--r--r-- 1 beatboxandchill beatboxandchill 0 Dec 22 01:44 /home/beatboxandchill/secure.txt
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ export MY_VAR="Hello, Linux!"
+
+┌──(beatboxandchill㉿KUNAL)-[/mnt/k/Linux_Basics_KunalGhugare]
+└─$ echo $MY_VAR
+Hello, Linux!
+
